@@ -92,6 +92,7 @@ final class HardAlarmTests: XCTestCase {
         XCTAssertEqual(AlarmChallengeChoice.photoHunt.resolveChallengeType(), .photoHunt)
         XCTAssertEqual(AlarmChallengeChoice.squats.resolveChallengeType(), .squats)
         XCTAssertEqual(AlarmChallengeChoice.steps.resolveChallengeType(), .steps)
+        XCTAssertEqual(AlarmChallengeChoice.typing.resolveChallengeType(), .typing)
     }
     
     func testPuzzleChoiceRandomChangesDayByDay() {
@@ -119,7 +120,8 @@ final class HardAlarmTests: XCTestCase {
         
         // Ensure that the challenge resolved is one of the valid pool containing both physical and cognitive challenges
         let validPool: [ChallengeType] = [
-            .pushups, .photoHunt, .mathMatch, .memorySequence, .squats, .shakePhone, .steps
+            .pushups, .photoHunt, .mathMatch, .memorySequence, .squats,
+            .shakePhone, .steps, .dualSliders, .typing
         ]
         XCTAssertTrue(validPool.contains(challenge1))
         XCTAssertTrue(validPool.contains(challenge2))
@@ -133,6 +135,12 @@ final class HardAlarmTests: XCTestCase {
         let sequence = [challenge1, challenge2, challenge3, challenge4, challenge5]
         let uniqueCount = Set(sequence).count
         XCTAssertGreaterThan(uniqueCount, 1, "Random challenge selection should vary across days")
+    }
+
+    func testTypingPuzzleAnswerMatching() {
+        XCTAssertTrue(TypingWordPuzzle.matches(typedAnswer: " Sunrise ", targetWord: "sunrise"))
+        XCTAssertFalse(TypingWordPuzzle.matches(typedAnswer: "sunrises", targetWord: "sunrise"))
+        XCTAssertFalse(TypingWordPuzzle.matches(typedAnswer: "sun rise", targetWord: "sunrise"))
     }
 
     func testBedtimeWavGeneration() {

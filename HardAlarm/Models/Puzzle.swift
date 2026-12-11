@@ -10,6 +10,7 @@ enum AlarmChallengeChoice: String, CaseIterable, Codable, Identifiable {
     case shakePhone = "Vigorous Shake"
     case steps = "Step Walkout"
     case dualSliders = "Dual Sliders"
+    case typing = "Typing Puzzle"
     
     var id: String { rawValue }
     
@@ -24,6 +25,7 @@ enum AlarmChallengeChoice: String, CaseIterable, Codable, Identifiable {
         case .shakePhone: return "iphone.radiowaves.left.and.right"
         case .steps: return "shoeprints.fill"
         case .dualSliders: return "slider.vertical.3"
+        case .typing: return "keyboard"
         }
     }
     
@@ -38,6 +40,7 @@ enum AlarmChallengeChoice: String, CaseIterable, Codable, Identifiable {
         case .shakePhone: return "Vigorous Shake"
         case .steps: return "Step Walkout"
         case .dualSliders: return "Dual Sliders"
+        case .typing: return "Typing Puzzle"
         }
     }
     
@@ -52,6 +55,7 @@ enum AlarmChallengeChoice: String, CaseIterable, Codable, Identifiable {
         case .shakePhone: return "Physical kinetic shake challenge"
         case .steps: return "Walk 20 steps away from bed"
         case .dualSliders: return "Slide knobs in matching random directions"
+        case .typing: return "Type the displayed word to silence the alarm"
         }
     }
     
@@ -74,6 +78,8 @@ enum AlarmChallengeChoice: String, CaseIterable, Codable, Identifiable {
             return .steps
         case .dualSliders:
             return .dualSliders
+        case .typing:
+            return .typing
         case .random:
             let calendar = Calendar.current
             let dayOfYear = calendar.ordinality(of: .day, in: .year, for: date) ?? calendar.component(.day, from: date)
@@ -87,7 +93,8 @@ enum AlarmChallengeChoice: String, CaseIterable, Codable, Identifiable {
                 .squats,
                 .shakePhone,
                 .steps,
-                .dualSliders
+                .dualSliders,
+                .typing
             ]
             let seed = (dayOfYear * 73856093) ^ (year * 19349663)
             let index = abs(seed) % available.count
@@ -113,6 +120,7 @@ enum ChallengeType: String, CaseIterable, Codable, Identifiable {
     case steps = "Step Walkout"
     case dualSliders = "Dual Sliders"
     case patternConnect = "Pattern Connect"
+    case typing = "Typing Puzzle"
     
     var id: String { rawValue }
     var title: String { rawValue }
@@ -128,6 +136,7 @@ enum ChallengeType: String, CaseIterable, Codable, Identifiable {
         case .steps: return "shoeprints.fill"
         case .dualSliders: return "slider.vertical.3"
         case .patternConnect: return "point.topleft.down.to.point.bottomright.curvepath.fill"
+        case .typing: return "keyboard"
         }
     }
     
@@ -142,6 +151,7 @@ enum ChallengeType: String, CaseIterable, Codable, Identifiable {
         case .steps: return "Walk 20 steps away from bed"
         case .dualSliders: return "Follow random direction instructions on dual sliders"
         case .patternConnect: return "Connect numbered points in ascending order"
+        case .typing: return "Type the displayed word"
         }
     }
 }

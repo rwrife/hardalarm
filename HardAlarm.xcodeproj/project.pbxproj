@@ -49,6 +49,7 @@
 		EAB62352A99150F15FEBDB63 /* MemoryMissionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCCB808F1CA39ED55536FD42 /* MemoryMissionView.swift */; };
 		F3127057761ED3094A9631A6 /* MemorySequence4x4View.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9531E373607EC389E363F598 /* MemorySequence4x4View.swift */; };
 		F9D1128B444AA2A641332D24 /* NeonComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED1E03E09A213D8429275DDE /* NeonComponents.swift */; };
+		A16D67F3B3459841C8D1F2A3 /* TypingWordPuzzleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B127EA49F0D8C2A51463A8DB /* TypingWordPuzzleView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -106,6 +107,7 @@
 		ED1E03E09A213D8429275DDE /* NeonComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeonComponents.swift; sourceTree = "<group>"; };
 		ED59ED483274E7E521446EEB /* AlarmSuccessView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmSuccessView.swift; sourceTree = "<group>"; };
 		EF6FEDC3718C46DC5006D0CF /* DualSlidersPuzzleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DualSlidersPuzzleView.swift; sourceTree = "<group>"; };
+		B127EA49F0D8C2A51463A8DB /* TypingWordPuzzleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TypingWordPuzzleView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
@@ -164,6 +166,7 @@
 				9531E373607EC389E363F598 /* MemorySequence4x4View.swift */,
 				D8250EA04D2404BBFD79CF17 /* PuzzleCatalogView.swift */,
 				38FA4E5D61BE1591EC235BED /* ShakePhonePuzzleView.swift */,
+				B127EA49F0D8C2A51463A8DB /* TypingWordPuzzleView.swift */,
 			);
 			path = Puzzles;
 			sourceTree = "<group>";
@@ -420,6 +423,7 @@
 				B6846F75126DCB1725BBBF71 /* VoiceMissionView.swift in Sources */,
 				D3FF7F99BBC0AA21E7FF343B /* WakeRecord.swift in Sources */,
 				25A8663DA285CB66DF0B29F7 /* WakeUpRingingView.swift in Sources */,
+				A16D67F3B3459841C8D1F2A3 /* TypingWordPuzzleView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
