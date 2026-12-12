@@ -50,6 +50,7 @@ When creating or editing an alarm, you select **exactly one challenge** or let H
 ### 🧩 Cognitive Puzzles
 - **Math Match**: Dynamically generated missing-operator, algebraic, and arithmetic equations with randomized numeric choices. Solves sleep inertia through quick mental calculation.
 - **Memory Sequence**: A 4x4 matrix puzzle that flashes a vivid color sequence, conceals it, and asks you to tap the exact target tile from memory.
+- **Typing Puzzle**: Retype a randomly selected wake-up word in the text box to dismiss the alarm.
 
 ### 🎲 Random (Day-by-Day)
 - Deterministically generates a different challenge every morning based on the calendar day. You wake up facing a surprise challenge so your brain can never anticipate or automate the dismissal routine.
@@ -204,7 +205,7 @@ hardalarm/
 │       ├── History/               # Wake streak tracker & statistics
 │       ├── Main/                  # Dashboard, alarm list, & challenge preview
 │       ├── Missions/              # Physical mission interfaces (Push-ups, Squats, Photo)
-│       ├── Puzzles/               # Mental puzzle interfaces (Math Match, Memory Matrix)
+│       ├── Puzzles/               # Mental puzzle interfaces (Math Match, Memory Matrix, Typing)
 │       ├── Ringing/               # Active ringing screen & celebration view
 │       └── Settings/              # Audio preview & anti-snooze preferences
 ├── HardAlarmTests/

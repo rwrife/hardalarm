@@ -126,6 +126,10 @@ struct PuzzleCatalogView: View {
                             DualSlidersPuzzleView {
                                 activePracticePuzzle = nil
                             }
+                        case .typing:
+                            TypingWordPuzzleView {
+                                activePracticePuzzle = nil
+                            }
                         }
                     }
                     .frame(maxHeight: 380)

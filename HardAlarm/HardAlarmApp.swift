@@ -72,6 +72,9 @@ struct HardAlarmApp: App {
                 } else if CommandLine.arguments.contains("-testSliders") || CommandLine.arguments.contains("-testDualSliders") {
                     alarmManager.triggerAlarm(Alarm.sampleAlarms[0])
                     alarmManager.currentChallengeType = .dualSliders
+                } else if CommandLine.arguments.contains("-testTyping") {
+                    alarmManager.triggerAlarm(Alarm.sampleAlarms[0])
+                    alarmManager.currentChallengeType = .typing
                 } else if CommandLine.arguments.contains("-testChallengesTab") {
                     alarmManager.selectedTab = .challenges
                 } else if CommandLine.arguments.contains("-testCelebration") {

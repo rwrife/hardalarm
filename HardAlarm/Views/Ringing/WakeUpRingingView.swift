@@ -299,6 +299,10 @@ struct WakeUpRingingView: View {
             DualSlidersPuzzleView {
                 alarmManager.completeCurrentPuzzle()
             }
+        case .typing:
+            TypingWordPuzzleView {
+                alarmManager.completeCurrentPuzzle()
+            }
         }
     }
     
